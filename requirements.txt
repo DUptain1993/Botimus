@@ -1,0 +1,46 @@
+# ============================================================
+# PROMETHEUS SUITE - Python Dependencies
+# ============================================================
+# Install with: pip install -r requirements.txt
+# ============================================================
+
+# --- Core Cryptography ---
+cryptography>=41.0.0
+pycryptodome>=3.19.0
+
+# --- Windows Integration ---
+pywin32>=306
+wmi>=1.5.1
+
+# --- Networking ---
+requests>=2.31.0
+
+# --- System Monitoring ---
+psutil>=5.9.5
+
+# --- Web Framework (Dashboard) ---
+flask>=3.0.0
+
+# --- Python Code Manipulation ---
+astor>=0.8.1
+
+# --- Environment Variables ---
+python-dotenv>=1.0.0
+
+# --- Database ---
+# sqlite3 is built-in
+
+# --- Compilation ---
+# pyinstaller is installed separately (see below)
+
+# --- Optional but Recommended ---
+pyinstaller>=6.0.0      # For building EXEs
+upx                     # For compression (install via apt)
+
+# ============================================================
+# Linux System Dependencies (Ubuntu)
+# ============================================================
+# Run: sudo apt-get install -y python3-dev build-essential
+# Run: sudo apt-get install -y mingw-w64        # For cross-compilation
+# Run: sudo apt-get install -y upx              # For EXE compression
+# ============================================================
